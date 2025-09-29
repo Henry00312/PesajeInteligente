@@ -53,7 +53,7 @@ PesajeInteligente/
 - CRUD completo de empresas  
 - Filtrado por nombre  
 - Validaciones automáticas  
-- ⏱Timestamps automáticos  
+- Timestamps automáticos  
 
 ---
 
